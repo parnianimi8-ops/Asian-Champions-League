@@ -1,0 +1,25 @@
+*{
+    background-color: rgb(250, 245, 235);
+}
+@font-face {
+    font-family: 'SGKara-Regular';
+    src: url('../SGKara-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+h1{
+    text-align: center;
+    color: gold;
+    text-shadow: 5px 2px 2px black;
+    font-size: 40px;
+}
+p{
+    max-width: 1300px;
+    padding: 10px;
+    max-height: 700px;
+    margin: auto;
+    text-align: center;
+    border-radius: 30px;
+    background-color: rgb(202, 132, 243);
+    font-size: 25px;
+}
